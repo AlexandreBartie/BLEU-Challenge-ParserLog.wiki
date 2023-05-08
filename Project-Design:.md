@@ -23,8 +23,8 @@
 ## Regex:
 > Responsible for applying the patterns and parameters that will be extracted during the parser process.
 
-## To view:
+## View:
 > Responsible for organizing views and grouping data by log types.
 
-##Useful:
+## Useful:
 > Responsible for applying generic function and leaving the code as clean as possible.
