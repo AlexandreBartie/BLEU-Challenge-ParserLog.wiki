@@ -11,20 +11,22 @@ The project has several folders where classes were grouped by affinity.
 ## Parser.Core.Log:
 > Responsible for defining the identity of each log and extracting the correct data parameters.
 
-## Format:
-> Responsible for formatting the output data, extracting information from the views created during the parser process.
-
-## Group:
-> Responsible for grouping data from views that need to be detailed.
-
-## List:
-> Responsible for management classes that need to be detailed.
-
-## Model:
+## Parser.Data.Model:
 > Responsible for defining views structure and reusing information.
 
-## View:
+## Parser.Data.View:
 > Responsible for organizing views and grouping data by log types.
 
-## Useful:
+## Parser.Data.Format:
+> Responsible for formatting the output data, extracting information from the views created during the parser process.
+
+## Parser.Data.Group:
+> Responsible for grouping data from views that need to be detailed.
+
+## Parser.Data.List:
+> Responsible for management classes that need to be detailed.
+
+
+
+## Parser.Lib:
 > Responsible for applying generic function and leaving the code as clean as possible.
