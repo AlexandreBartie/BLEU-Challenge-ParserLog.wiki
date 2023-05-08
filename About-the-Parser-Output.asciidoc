@@ -10,7 +10,7 @@ It is possible to define which views will be shown in the data output:
         show.CreatureSpotlight = true; // Extra Challenge
     }
 
-## Player Statistics:
+# View Player Statistics:
 
 ============================================================
                      Player Statistics                      
@@ -105,12 +105,12 @@ It is possible to define which views will be shown in the data output:
 ============================================================
             Creature Spotlight: cyclop*, dragon*            
 ------------------------------------------------------------
-  Creature Name      HealedPower    LostPower DamagePlayer
-  cyclops                     0        2,080          101
-  cyclops smith               0          435           29
-  dragon                    171       21,821        2,427
+  Creature Name     DamagePlayer    LostPower  HealedPower
+  cyclops                   101        2,080            0
+  cyclops smith              29          435            0
+  dragon                  2,427       21,821          171
   dragon hatchling            0          760            0
-  dragon lord               234        4,034        1,770
+  dragon lord             1,770        4,034          234
 ------------------------------------------------------------
 
 ## Extra Challeng: Black Knight creature
@@ -127,7 +127,7 @@ The result will be this ...
 ============================================================
                 Creature Spotlight: *Knight*                
 ------------------------------------------------------------
-  Creature Name      HealedPower    LostPower DamagePlayer
-  Black Knight                0        1,800          449
+  Creature Name     DamagePlayer    LostPower  HealedPower
+  Black Knight              449        1,800            0
 ------------------------------------------------------------
 
