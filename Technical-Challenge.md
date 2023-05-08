@@ -1,5 +1,3 @@
-# Technical Challenge
-
 ## **This is project was created to solve a Ambipar Bleu technical test.**
 
 The project was written in C# using a console application template.
