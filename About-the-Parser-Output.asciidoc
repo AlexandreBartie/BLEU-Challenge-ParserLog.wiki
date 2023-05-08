@@ -32,7 +32,7 @@ It is possible to define which views will be shown in the data output:
      -wyvern                            47 points       4#
 ------------------------------------------------------------
 
-## Creature Statistics:
+# View Creature Statistics:
 
 ============================================================
                     Creature Statistics                     
@@ -63,7 +63,7 @@ It is possible to define which views will be shown in the data output:
      -wyvern                         2,385 points       9#
 ------------------------------------------------------------
 
-## Looted Items:
+# View Looted Items:
 
 ============================================================
                         Looted Items                        
@@ -100,7 +100,7 @@ It is possible to define which views will be shown in the data output:
      -white mushrooms                    2 items        1#
 ------------------------------------------------------------
 
-## Creature Spotlight:
+# View Creature Spotlight:
 
 ============================================================
             Creature Spotlight: cyclop*, dragon*            
@@ -113,7 +113,7 @@ It is possible to define which views will be shown in the data output:
   dragon lord             1,770        4,034          234
 ------------------------------------------------------------
 
-## Extra Challeng: Black Knight creature
+# View Extra Challenge: Black Knight creature
 
 In the debug mode it is possible to put a wildcard *Knight*
 
