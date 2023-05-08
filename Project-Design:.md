@@ -2,30 +2,29 @@
 
 > Yes. There really are many classes, but the idea is to create classes with single responsibility based on good design practices.
 
-***
 ## Core:
-> Responsible to import files, enviroment settings, sessions of logs and define what data needs to show in the output.
+> Responsible for importing files, environment settings, session logs and defining what data needs to be shown in the output.
 
 ## Format:
-> Responsible to format the output data, extracting informations of views created during the parser process.
+> Responsible for formatting the output data, extracting information from the views created during the parser process.
 
 ## Group:
-> Responsible to grouping data of views that need to be details.
+> Responsible for grouping data from views that need to be detailed.
 
 ## List:
-> Responsible to manager classes that need to be detailed.
+> Responsible for management classes that need to be detailed.
 
-## Log:
-> Responsible to define the identity of each record log and extract the correct data parameters.
+## Record:
+> Responsible for defining the identity of each log log and extracting the correct data parameters.
 
 ## Model:
-> Responsible to define structure of views and reuse informations.
+> Responsible for defining views structure and reusing information.
 
 ## Regex:
-> Responsible to register and apply the patterns and parameters that will be extracted during the parser process.
+> Responsible for applying the patterns and parameters that will be extracted during the parser process.
 
-## View:
-> Responsible to organize views and grouping data for types of logs.
+## To view:
+> Responsible for organizing views and grouping data by log types.
 
-## Util:
-> Responsible to apply generic function and give the code more clean as possible.
+##Useful:
+> Responsible for applying generic function and leaving the code as clean as possible.
