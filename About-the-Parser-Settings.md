@@ -1,4 +1,4 @@
-# Views of the FileLog
+# Setting show or hide views 
 
 It is possible to define which views will be shown in the data output:
 
