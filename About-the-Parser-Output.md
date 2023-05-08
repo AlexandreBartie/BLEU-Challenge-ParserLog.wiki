@@ -135,4 +135,5 @@ The result will be this ...
 ------------------------------------------------------------
            Statistics based by file log extracted           
 ------------------------------------------------------------
-[ViewCreatureSpotlight.txt](https://github.com/AlexandreBartie/BLEU-Challenge-ParserLog/files/11425712/ViewCreatureSpotlight.txt)
+[ViewCreatureSpotlight.output.txt](https://github.com/AlexandreBartie/BLEU-Challenge-ParserLog/files/11425719/ViewCreatureSpotlight.output.txt)
+
