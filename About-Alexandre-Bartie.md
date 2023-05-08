@@ -14,15 +14,15 @@ I am prepared to write a code on different platforms like C#, Java, TypScript an
 
 > Combined, OOP and test automation are able to create a complex and concise system without scattering functionality and business rules.
 
-### Developers
+### Help Developers
 
 > I can help the developer to create the best unit tests, mock their component dependencies and review parts of the code to increase efficiency and reusability. I use a refactoring process to make code more flexible, reusable, and simple to change.
 
-### Product Owner
+### Help Product Owner
 
 > I can help the product owner to make sure all the features are implemented and support different contexts and scenarios. Tests can be written using a BDD approach where business language is used to describe acceptance criteria.
 
-### Project Manager
+### Help Project Manager
 
 > I can help the project manager to control the progress of the sprints and know exactly what has been done or not done at any point in the project. The code will be promoted whenever the different test levels are green in the CI/CD. 
 
