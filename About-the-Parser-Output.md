@@ -2,35 +2,35 @@
 
 It is possible to define which views will be shown in the data output:
 
-public StartApp()
-{
-    show.PlayerStatistics = true;
-    show.CreatureStatistics = true;
-    show.LootedItems = true;
-    show.CreatureSpotlight = true; // Extra Challenge
-}
+    public StartApp()
+    {
+        show.PlayerStatistics = false;
+        show.CreatureStatistics = false;
+        show.LootedItems = false;
+        show.CreatureSpotlight = true; // Extra Challenge
+    }
 
 ## Player Statistics:
 
-============================================================
+`============================================================
                      Player Statistics                      
 ------------------------------------------------------------
   Experience                        28,462 points     129#
-  HealedPower                        8,048 points      27#
-  LostPower                          7,683 points     353#
-   -unknown                          2,137 points     203#
-   -byCreature                       5,546 points     150#
-     -Black Knight                     449 points       4#
-     -bonelord                         234 points       8#
-     -cyclops                          101 points       6#
-     -cyclops smith                     29 points       1#
-     -dragon                         2,427 points      44#
-     -dragon lord                    1,770 points      34#
-     -dwarf soldier                     17 points       3#
-     -ghoul                              2 points       1#
-     -scorpion                         470 points      45#
-     -wyvern                            47 points       4#
-------------------------------------------------------------
+  `HealedPower                        8,048 points      27#`
+  `LostPower                          7,683 points     353#`
+   `-unknown                          2,137 points     203#`
+   `-byCreature                       5,546 points     150#`
+     `-Black Knight                     449 points       4#`
+     `-bonelord                         234 points       8#`
+     `-cyclops                          101 points       6#`
+     `-cyclops smith                     29 points       1#`
+     `-dragon                         2,427 points      44#`
+     `-dragon lord                    1,770 points      34#`
+     `-dwarf soldier                     17 points       3#`
+     `-ghoul                              2 points       1#`
+     `-scorpion                         470 points      45#`
+     `-wyvern                            47 points       4#`
+`------------------------------------------------------------`
 
 ## Creature Statistics:
 
