@@ -6,7 +6,7 @@ I want to be a part of your good team, having more QA challenges, learning new t
 
 I am prepared to write a code on different platforms like C#, Java, TypScript and use different automation test libraries like Selenium, Cypress, Playwright, XUnit, Postman and other dozens of open source tools available.
 
-### OOP and Automation
+### OOP and Automation Mindset
 
 > OOP is the key to encapsulating code and providing control over project complexity.
 
