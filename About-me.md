@@ -8,11 +8,13 @@ I am prepared to write a code on different platforms like C#, Java, TypScript an
 
 ### OOP and Automation
 
-OOP is the key to encapsulating code and providing control over project complexity.
+> OOP is the key to encapsulating code and providing control over project complexity.
 
 Automation testing is a way to empower the team to refactor code and improve quality while reducing change risks.
 
 Combined, OOP and test automation are able to create a complex and concise system without scattering functionality and business rules.
+***
+
 
 
 ### Developers
