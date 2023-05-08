@@ -1,4 +1,4 @@
-### # Welcome to the BLEU-Challenge-ParserLog wiki!
+### Welcome to the BLEU-Challenge-ParserLog wiki!
 
 This is project was created to solve a Ambipar Bleu technical test.
 The project was written in C# using a console application template.
