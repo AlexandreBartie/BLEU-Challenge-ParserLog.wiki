@@ -127,11 +127,12 @@ In the debug mode it is possible to put a wildcard *Knight*
 
 The result will be this ...
 
-============================================================
+------------------------------------------------------------
                 Creature Spotlight: *Knight*                
 ------------------------------------------------------------
   Creature Name      HealedPower    LostPower DamagePlayer
   Black Knight                0        1,800          449
 ------------------------------------------------------------
            Statistics based by file log extracted           
-============================================================
+------------------------------------------------------------
+[ViewCreatureSpotlight.txt](https://github.com/AlexandreBartie/BLEU-Challenge-ParserLog/files/11425712/ViewCreatureSpotlight.txt)
