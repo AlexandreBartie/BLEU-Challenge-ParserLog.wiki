@@ -18,4 +18,12 @@ This is project was created to solve a Ambipar Bleu technical test.
 
 [About Alexandre Bartie](https://github.com/AlexandreBartie/BLEU-Challenge-ParserLog/wiki/About-Alexandre-Bartie)
 
-https://github.com/AlexandreBartie/BLEU-Challenge-ParserLog/wiki/About-the-Project-Design
+[About Project Design](https://github.com/AlexandreBartie/BLEU-Challenge-ParserLog/wiki/About-the-Project-Design)
+
+[About Extra Challenge](https://github.com/AlexandreBartie/BLEU-Challenge-ParserLog/wiki/About-Extra-Challenge)
+
+[About Unit Testing]https://github.com/AlexandreBartie/BLEU-Challenge-ParserLog/wiki/About-Unit-Testing
+
+[About Parser Views]https://github.com/AlexandreBartie/BLEU-Challenge-ParserLog/wiki/About-the-Parser-Views
+
+[About Parser Settings]https://github.com/AlexandreBartie/BLEU-Challenge-ParserLog/wiki/About-the-Parser-Settings
