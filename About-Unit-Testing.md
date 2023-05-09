@@ -8,11 +8,25 @@ The third level envolving to use real files and apply filters to validate and se
 
 ## RecordLogTest 
 
-> Create different test cases to verify if the code identify correctly the type of record and extract the data parameters.
+> The purpose of these test cases is to verify that the code correctly identifies the type of record and extracts parameters from the data.
+
+* Need to identity "PlayerHealedPower" log;
+* Need to identity "PlayerLostPower" log;
+* Need to identity "PlayerLostPowerByCreature" log;
+* Need to identity "PlayerGainedExperience" log;
+* Need to identity "PlayerLootedByCreature" log;
+* Need to identity "CreatureLostPower" log;
+* Need to identity "CreatureHealedPower" log; (extra)
 
 ![Screenshot (34)](https://user-images.githubusercontent.com/56951490/236970565-b9720c0a-6f1d-490f-8402-ba705002f4d7.png)
 
+## GroupDataTest 
 
+> The objective of these test cases is to verify that the system knows how to correctly extract the parameters and sum the values in groups.
+
+* Need to check plural and singular nouns;
+* Need to put 1 qty when not informed;
+* Need to ignore "Nothing" when told;
 
 ![Screenshot (35)](https://user-images.githubusercontent.com/56951490/236980160-544625e1-9669-4480-83b1-f6bf9f1a5802.png)
 
