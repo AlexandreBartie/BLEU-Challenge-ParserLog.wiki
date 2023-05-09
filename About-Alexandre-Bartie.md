@@ -1,10 +1,10 @@
 Hi, my name is Alexander Bartie. 
 
-I am very interested in joining your QA team as a Software Test Engineer, Test Architect, Test Lead or Test Automater.
+> I am very interested in joining your QA team as a Software Test Engineer, Test Architect, Test Lead or Test Automater.
 
-I want to be a part of your good team, having more QA challenges, learning new tools and languages and good work IT experiences.
+> I want to be a part of your good team, having more QA challenges, learning new tools and languages and good work IT experiences.
 
-I am prepared to write a code on different platforms like C#, Java, TypScript and use different automation test libraries like Selenium, Cypress, Playwright, XUnit, Postman and other dozens of open source tools available.
+> I am prepared to write a code on different platforms like C#, Java, TypScript and use different automation test libraries like Selenium, Cypress, Playwright, XUnit, Postman and other dozens of open source tools available.
 
 ### OOP and Automation Skills
 
