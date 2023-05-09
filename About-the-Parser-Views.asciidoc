@@ -88,7 +88,7 @@
 ------------------------------------------------------------
 
 ============================================================
-## View Creature Spotlight (https://github.com/AlexandreBartie/BLEU-Challenge-ParserLog/wiki/About-Extra-Challenge[Extra Feature])
+## View Creature Spotlight
 ============================================================
             Creature Spotlight: cyclop*, dragon*            
 ------------------------------------------------------------
@@ -100,6 +100,7 @@
   dragon lord             1,770        4,034          234
 ------------------------------------------------------------
 
+
 ------------------------------------------------------------
-The extra in title means that this view was created to add a new extra feature.
+(https://github.com/AlexandreBartie/BLEU-Challenge-ParserLog/wiki/About-Extra-Challenge[Extra Feature]): The extra in title means that this view was created to add a new extra feature.
 ------------------------------------------------------------
