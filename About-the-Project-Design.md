@@ -28,3 +28,6 @@ The project has several folders where classes were grouped by affinity.
 
 ## Parser.Lib:
 > Responsible for applying generic function and leaving the code as clean as possible.
+
+## Parser.Unit:
+> Responsible for validating Parser resource behaviors using automated testing process by invoking class methods and comparing results to expected values.
