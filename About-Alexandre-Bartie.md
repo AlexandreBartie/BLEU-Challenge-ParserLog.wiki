@@ -6,13 +6,13 @@
 
 > I am prepared to write a code on different platforms like C#, Java, TypScript and use different automation test libraries like Selenium, Cypress, Playwright, XUnit, Postman and other dozens of open source tools available.
 
-### Agile Test Mindset
+### Agile Testing Mindset
 
-> OOP is the key to encapsulating code and providing control over project complexity.
+> Applying automation tests as soon as possible is the biggest challenge of the IT project. The best strategy is to share models and frameworks with several other test projects using a vertical approach.
 
-> Automation testing is a way to empower the team to refactor code and improve quality while reducing change risks.
+> These QA vertical structures need to be improved every day to reduce complexity and maintain more control and organization of the test environment.
 
-> Combined, OOP and test automation are able to create a complex and concise system without scattering functionality and business rules.
+> Good QA vertical architectures improve the quality, productivity, and control of IT releases by allowing multiple projects to get the right feedback on what works and what doesn't work in each sprint.
 
 ### OOP and Automation Skills
 
