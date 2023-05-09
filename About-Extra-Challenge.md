@@ -2,9 +2,9 @@ This challenge features extra features as described below:
 
 ### Add the following information to the application output:
 
-* `What is the total health of Black Knight creature?`
+### * `What is the total health of Black Knight creature?`
 
-* `What is the total damage taken by unknown origins?`
+### * `What is the total damage taken by unknown origins?`
 
 Hi, my name is Alexandre.
 I am very interested in joining your QA team as a Software Test Engineer, Test Architect, Test Lead or Test Automater.
