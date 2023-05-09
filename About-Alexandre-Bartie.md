@@ -16,9 +16,9 @@
 
 ### Help QAs
 
-> I can help the QA to improve coverage, productivity and patterns to apply in manual and automation test process. I adapt frameworks to keep more easy and simple.
+I can help QAs improve manual and automation test process coverage, productivity, and standards. 
 
-the best unit tests, mock their component dependencies and review parts of the code to increase efficiency and reusability. I use a refactoring process to make code more flexible, reusable, and simple to change.
+I adapt the famous frameworks to keep automation easier and simpler to create and add more resources.
 
 ### Help Developers
 
