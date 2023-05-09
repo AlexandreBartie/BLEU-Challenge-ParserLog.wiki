@@ -36,6 +36,10 @@ It's not a good idea to think that if the creature damages a player by 100 point
 
 > In the production mode the second parameter (optional) defines the Spotlight 
 
+`Parserlog "Session-Full.txt" *Knight*,cyclops*"`
+
+> This is part of the code that checks the amount of arguments
+
         if (args.Length == 0)
         {
             Console.WriteLine("Please, add a file name as a parameter.");
