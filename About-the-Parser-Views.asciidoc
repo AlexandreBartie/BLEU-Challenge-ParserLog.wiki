@@ -88,7 +88,7 @@
 ------------------------------------------------------------
 
 ============================================================
-## View Creature Spotlight (Extra)
+## View Creature Spotlight (https://github.com/AlexandreBartie/BLEU-Challenge-ParserLog/wiki/About-Extra-Challenge[Extra Feature])
 ============================================================
             Creature Spotlight: cyclop*, dragon*            
 ------------------------------------------------------------
