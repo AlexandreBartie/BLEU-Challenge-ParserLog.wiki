@@ -30,5 +30,13 @@ The third level envolving to use real files and apply filters to validate and se
 
 ![Screenshot (35)](https://user-images.githubusercontent.com/56951490/236980160-544625e1-9669-4480-83b1-f6bf9f1a5802.png)
 
+## PlayerViewTest 
+
+> The objective of these test cases is to verify that the system knows how to correctly extract the parameters and sum the values in groups.
+
+* Need to check plural and singular nouns;
+* Need to put 1 qty when not informed;
+* Need to ignore "Nothing" when told;
+
 ![Screenshot (36)](https://user-images.githubusercontent.com/56951490/236980432-aa12df45-8ee4-4d50-9830-571972f5a8be.png)
 
