@@ -34,3 +34,16 @@ It's not a good idea to think that if the creature damages a player by 100 point
         app.Run("Session-Full.txt", "*Knight*");
     }
 
+> In the production mode the second parameter (optional) defines the Spotlight 
+
+        if (args.Length == 0)
+        {
+            Console.WriteLine("Please, add a file name as a parameter.");
+            Console.WriteLine(" -The file needs to be in the same path of the executable.");
+            Console.WriteLine(" -Use a second optional parameter to focus data of creatures!");
+            Console.WriteLine("");
+            Console.WriteLine("""** Sintaxe: Parserlog {FileName} {Creatures wildcard}""");
+            Console.WriteLine("""** Example: Parserlog "Session-Full.txt" *Knight*,cyclops*""");
+
+            Environment.Exit(-1);
+        }
