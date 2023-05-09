@@ -1,11 +1,32 @@
+# Setting FileName and Spotlights
+
+> It is possible to define which file log will be opened and have its data extracted and organized.
+
+> It is possible to define which creatures will be shown in a separate report. This feature was included in the extra challenge.
+
+    public void Run(string fileName, string creatureRules)
+    {
+
+        // Set rules for spotlight creatures
+        parser.SetSpotlight(creatureRules);
+
+        // Set file will be opened file will be opened
+        if (parser.LoadFile(fileName))
+        {
+            Console.WriteLine(parser.txt);
+        }
+        else
+            Environment.Exit(-1);
+    }
+
 # Setting show or hide views 
 
-It is possible to define which views will be shown in the data output:
+> It is possible to define which views will be shown in the data output:
 
     public StartApp()
     {
-        show.PlayerStatistics = false;
-        show.CreatureStatistics = false;
-        show.LootedItems = false;
-        show.CreatureSpotlight = true; // Extra Challenge
+        parser.show.PlayerStatistics = false;
+        parser.show.CreatureStatistics = false;
+        parser.show.LootedItems = false;
+        parser.show.CreatureSpotlight = true; // Extra Challenge
     }
