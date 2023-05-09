@@ -11,7 +11,8 @@ These two features have been implemented but affected the different way of the o
 
 In the Player View was added a row that shows exactly the damage by unknown origins in the same moment where shows the total damage and total damage by creatures.
 
-![Screenshot (40)](https://user-images.githubusercontent.com/56951490/236994834-9b445cce-ea83-4634-ada8-fe7689106165.png)
+![Screenshot (40)](https://user-images.githubusercontent.com/56951490/236994962-19447dd4-a1a3-4b92-913f-bee4850c5ad7.png)
+
 
 
 
