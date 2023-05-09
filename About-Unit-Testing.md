@@ -16,7 +16,7 @@ The third level envolving to use real files and apply filters to validate and se
 * Need to identity "PlayerGainedExperience" log;
 * Need to identity "PlayerLootedByCreature" log;
 * Need to identity "CreatureLostPower" log;
-* Need to identity "CreatureHealedPower" log; (extra)
+* Need to identity "CreatureHealedPower" log; ([Extra Feature](https://github.com/AlexandreBartie/BLEU-Challenge-ParserLog/wiki/About-Extra-Challenge))
 
 ![Screenshot (34)](https://user-images.githubusercontent.com/56951490/236970565-b9720c0a-6f1d-490f-8402-ba705002f4d7.png)
 
