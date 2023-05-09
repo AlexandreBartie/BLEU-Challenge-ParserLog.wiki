@@ -74,3 +74,17 @@ and different scenarios:
 * Need to works in PlayerLootedByCreature logs;
 
 ![Screenshot (45)](https://user-images.githubusercontent.com/56951490/237016549-9f68dabb-b731-4c65-9803-8f0e44fdd3a8.png)
+
+## SpotlightViewTest (Extra)
+
+> The objective of these test cases is create fake files that simulate different scenarios of the same kind of log and validate if the system knows to manager this variations when LOOT items happen.
+
+* Need to check totals and counts using several filters;
+* Need to check if items are listed in alphabetical order;
+* Need to check if items are listed using plural names;
+* Need to check if items are add 1 when not informed;
+* Need to check if items are ignored when informed NOTHING;
+
+and different scenarios:
+
+* Need to works in PlayerLootedByCreature logs;
