@@ -23,26 +23,14 @@ It's not a good idea to think that if the creature damages a player by 100 point
 
 > _So the best approach is to get the basic information and not get ahead in calculating the creature's health._
 
-
 ![Screenshot (41)](https://user-images.githubusercontent.com/56951490/237000838-5998b0fe-7b2c-4cb2-b622-6e3a32feaec0.png)
 
+### How setting Black Knight in Spotlight
 
-============================================================
-## View Extra Challenge
-### Black Knight
-
-In the debug mode it is possible to put a wildcard *Knight*
+> In the debug mode it is possible to put a wildcard *Knight*
 
     {
         var app = new StartApp();
         app.Run("Session-Full.txt", "*Knight*");
     }
 
-The result will be this ...
-
-============================================================
-                Creature Spotlight: *Knight*                
-------------------------------------------------------------
-  Creature Name     DamagePlayer    LostPower  HealedPower
-  Black Knight              449        1,800            0
-------------------------------------------------------------
