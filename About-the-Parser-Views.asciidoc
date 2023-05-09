@@ -102,5 +102,6 @@
 
 
 ------------------------------------------------------------
-[https://github.com/AlexandreBartie/BLEU-Challenge-ParserLog/wiki/About-Extra-Challeng(https://github.com/AlexandreBartie/BLEU-Challenge-ParserLog/wiki/About-Extra-Challenge[Extra Feature])[Extra Feature]]: This view was created to add a new extra feature.
+                     [Extra Feature]
+     This view was created to add a new extra feature.
 ------------------------------------------------------------
