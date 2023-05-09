@@ -101,8 +101,8 @@
 ------------------------------------------------------------
 
 ============================================================
-## View Creature Spotlight 
-### Black Knight creature
+## View Extra Challenge
+### Black Knight
 
 In the debug mode it is possible to put a wildcard *Knight*
 
