@@ -6,6 +6,14 @@
 
 > I am prepared to write a code on different platforms like C#, Java, TypScript and use different automation test libraries like Selenium, Cypress, Playwright, XUnit, Postman and other dozens of open source tools available.
 
+### Agile Test Mindset
+
+> OOP is the key to encapsulating code and providing control over project complexity.
+
+> Automation testing is a way to empower the team to refactor code and improve quality while reducing change risks.
+
+> Combined, OOP and test automation are able to create a complex and concise system without scattering functionality and business rules.
+
 ### OOP and Automation Skills
 
 > OOP is the key to encapsulating code and providing control over project complexity.
