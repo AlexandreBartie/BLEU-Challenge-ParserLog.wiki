@@ -11,7 +11,7 @@ The third level envolving to use real files and apply filters to validate and se
 > The purpose of these test cases is to verify that the code correctly identifies the type of record and extracts parameters from the data.
 
 * Need to identity "PlayerHealedPower" log;
-* Need to identity "PlayerLostPower" log;
+* Need to identity "PlayerLostPowerByUnknown" log;
 * Need to identity "PlayerLostPowerByCreature" log;
 * Need to identity "PlayerGainedExperience" log;
 * Need to identity "PlayerLootedByCreature" log;
@@ -32,11 +32,17 @@ The third level envolving to use real files and apply filters to validate and se
 
 ## PlayerViewTest 
 
-> The objective of these test cases is to verify that the system knows how to correctly extract the parameters and sum the values in groups.
+> The objective of these test cases is create fake files that simulate different scenarios of the same kind of log and validate if the system knows to manager this variations.
 
-* Need to check plural and singular nouns;
-* Need to put 1 qty when not informed;
-* Need to ignore "Nothing" when told;
+* Need to check verify totals and counts using several filters;
 
-![Screenshot (36)](https://user-images.githubusercontent.com/56951490/236980432-aa12df45-8ee4-4d50-9830-571972f5a8be.png)
+and different scenarios:
+
+* Need to works in PlayerGainedExperiencelogs;
+* Need to works in PlayerHealedPower logs;
+* Need to works in PlayerLostPowerByUnknown;
+* Need to works in PlayerLostPowerByCreature;
+
+![Screenshot (42)](https://user-images.githubusercontent.com/56951490/237007400-60a3745e-9b99-4ba4-adfa-9a466d580ade.png)
+
 
