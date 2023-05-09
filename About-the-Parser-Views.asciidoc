@@ -113,7 +113,8 @@ It is possible to define which views will be shown in the data output:
   dragon lord             1,770        4,034          234
 ------------------------------------------------------------
 
-# View Extra Challenge: Black Knight creature
+# View Extra Challenge:
+Black Knight creature
 
 In the debug mode it is possible to put a wildcard *Knight*
 
