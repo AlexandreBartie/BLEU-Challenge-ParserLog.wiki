@@ -1,14 +1,16 @@
-## View Creature Spotlight 
-============================================================
-            Creature Spotlight: cyclop*, dragon*            
-------------------------------------------------------------
-  Creature Name     DamagePlayer    LostPower  HealedPower
-  cyclops                   101        2,080            0
-  cyclops smith              29          435            0
-  dragon                  2,427       21,821          171
-  dragon hatchling            0          760            0
-  dragon lord             1,770        4,034          234
-------------------------------------------------------------
+This challenge has the extra feature where it is possible to sumarize the information about a creature.
+
+Add the following information to the application output:
+What is the total health of Black Knight creature?
+What is the total damage taken by unknown origins?
+
+Hi, my name is Alexandre.
+I am very interested in joining your QA team as a Software Test Engineer, Test Architect, Test Lead or Test Automater.
+
+I want to be a part of your good team, having more QA challenges, learning new tools and languages and good work IT experiences.
+
+I am prepared to write a code on different platforms like C#, Java, TypScript and use different automation test libraries like Selenium, Cypress, Playwright, XUnit, Postman and other dozens of open source tools available.
+
 
 ============================================================
 ## View Extra Challenge
