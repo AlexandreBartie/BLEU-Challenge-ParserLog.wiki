@@ -20,7 +20,6 @@
 ------------------------------------------------------------
 
 ============================================================
-
 ## View Creature Statistics 
 ============================================================
                     Creature Statistics                     
@@ -89,6 +88,8 @@
 ------------------------------------------------------------
 
 ============================================================
+## View Creature Spotlight 
+============================================================
             Creature Spotlight: cyclop*, dragon*            
 ------------------------------------------------------------
   Creature Name     DamagePlayer    LostPower  HealedPower
@@ -99,8 +100,9 @@
   dragon lord             1,770        4,034          234
 ------------------------------------------------------------
 
-# View Extra Challenge:
-Black Knight creature
+============================================================
+## View Creature Spotlight 
+### Black Knight creature
 
 In the debug mode it is possible to put a wildcard *Knight*
 
