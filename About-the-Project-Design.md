@@ -21,12 +21,10 @@ The project has several folders where classes were grouped by affinity.
 > Responsible for formatting the output data, extracting information from the views created during the parser process.
 
 ## Parser.Data.Group:
-> Responsible for grouping data from views that need to be detailed.
+> Responsible for grouping data from [views](https://github.com/AlexandreBartie/BLEU-Challenge-ParserLog/wiki/About-the-Parser-Views) that need to be detailed.
 
 ## Parser.Data.List:
 > Responsible for management classes that need to be detailed.
-
-
 
 ## Parser.Lib:
 > Responsible for applying generic function and leaving the code as clean as possible.
