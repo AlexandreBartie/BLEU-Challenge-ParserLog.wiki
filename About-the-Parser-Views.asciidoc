@@ -1,5 +1,6 @@
+## View Player Statistics 
 ============================================================
-                     Player Statistics                      
+                  ## Player Statistics                      
 ------------------------------------------------------------
   Experience                        28,462 points     129#
   HealedPower                        8,048 points      27#
