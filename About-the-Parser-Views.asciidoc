@@ -99,3 +99,5 @@
   dragon hatchling            0          760            0
   dragon lord             1,770        4,034          234
 ------------------------------------------------------------
+
+The extra added in title means that this view was created to add a new feature 
