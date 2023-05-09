@@ -17,3 +17,5 @@ This is project was created to solve a Ambipar Bleu technical test.
 # Project Information
 
 [About Alexandre Bartie](https://github.com/AlexandreBartie/BLEU-Challenge-ParserLog/wiki/About-Alexandre-Bartie)
+
+https://github.com/AlexandreBartie/BLEU-Challenge-ParserLog/wiki/About-the-Project-Design
