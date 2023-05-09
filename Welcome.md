@@ -10,7 +10,7 @@ This is project was created to solve a Ambipar Bleu technical test.
 
 > This project builds an executable capable of reading a log file from the Tibia server log, created during game sessions.
 
-> The unit test was created applying the Xunit library.
+> The [Unit Test](https://github.com/AlexandreBartie/BLEU-Challenge-ParserLog/wiki/About-Unit-Testing) was created applying the Xunit library.
 
 # Project Information
 
