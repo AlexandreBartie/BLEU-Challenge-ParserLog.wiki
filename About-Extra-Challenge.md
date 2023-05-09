@@ -15,7 +15,13 @@ In the Player View was added a row that shows exactly the damage by unknown orig
 
 ### Total health of Black Knight creature
 
+> _The correct way to calculate the creature's health was not explicitly described in the document._
 
+Normally, I would ask to improve the description about this feature, but because it is a challenge, I thought it better to show the amount of health lost and the damage done by the creature to the player during battles.
+
+It's not a good idea to think that if the creature damages a player by 100 points, this creature will gain the same health points.
+
+> _So the best approach is to get the basic information and not get ahead in calculating the creature's health._
 
 
 
