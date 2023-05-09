@@ -30,4 +30,4 @@ The project has several folders where classes were grouped by affinity.
 > Responsible for applying generic function and leaving the code as clean as possible.
 
 ## Parser.Unit:
-> Responsible for validating Parser resource behaviors using automated testing process by invoking class methods and comparing results to expected values.
+> Responsible for validating Parser resource behaviors using [Unit Test](https://github.com/AlexandreBartie/BLEU-Challenge-ParserLog/wiki/About-Unit-Testing) process by invoking class methods and comparing results to expected values.
