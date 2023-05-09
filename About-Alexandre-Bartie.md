@@ -22,7 +22,7 @@
 
 ### Help Developers
 
-> > I can help the developer to create the best unit tests, mock their component dependencies and review parts of the code to increase efficiency and reusability. 
+> I can help developers to create the best unit tests, mock their component dependencies and review parts of the code to increase efficiency and reusability. 
 
 > I use a refactoring process to make code more flexible, reusable, and simple to change.
 
