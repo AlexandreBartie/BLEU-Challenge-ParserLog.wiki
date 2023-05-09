@@ -5,12 +5,15 @@ This challenge previews extra features as described below.
 * ### `What is the total health of Black Knight creature?`
 * ### `What is the total damage taken by unknown origins?`
 
-Hi, my name is Alexandre.
-I am very interested in joining your QA team as a Software Test Engineer, Test Architect, Test Lead or Test Automater.
+These two features have been implemented but affected the different way of the output views. 
 
-I want to be a part of your good team, having more QA challenges, learning new tools and languages and good work IT experiences.
+### Total damage taken by unknown origins
 
-I am prepared to write a code on different platforms like C#, Java, TypScript and use different automation test libraries like Selenium, Cypress, Playwright, XUnit, Postman and other dozens of open source tools available.
+In the Player View was added a row that shows exactly the damage by unknown origins in the same moment where shows the total damage and total damage by creatures.
+
+
+
+
 
 
 ============================================================
