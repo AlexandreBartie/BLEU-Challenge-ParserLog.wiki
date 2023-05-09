@@ -1,8 +1,8 @@
-## This challenge features extra features as described below:
+## Extra Features:
 
+This challenge previews extra features as described below.
 
 * ### `What is the total health of Black Knight creature?`
-
 * ### `What is the total damage taken by unknown origins?`
 
 Hi, my name is Alexandre.
