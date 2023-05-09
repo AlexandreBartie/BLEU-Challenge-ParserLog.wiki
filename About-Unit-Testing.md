@@ -32,17 +32,33 @@ The third level envolving to use real files and apply filters to validate and se
 
 ## PlayerViewTest 
 
-> The objective of these test cases is create fake files that simulate different scenarios of the same kind of log and validate if the system knows to manager this variations.
+> The objective of these test cases is create fake files that simulate different scenarios of the same kind of log and validate if the system knows to manager this variations when PLAYERS are affected.
 
-* Need to check verify totals and counts using several filters;
+* Need to check totals and counts using several filters;
 
 and different scenarios:
 
-* Need to works in PlayerGainedExperiencelogs;
+* Need to works in PlayerGainedExperience logs;
 * Need to works in PlayerHealedPower logs;
+* Need to works in PlayerLostPowerByUnknown logs;
+* Need to works in PlayerLostPowerByCreature logs;
+
+![Screenshot (42)](https://user-images.githubusercontent.com/56951490/237007400-60a3745e-9b99-4ba4-adfa-9a466d580ade.png)
+
+## CreatureViewTest 
+
+> The objective of these test cases is create fake files that simulate different scenarios of the same kind of log and validate if the system knows to manager this variations when CREATURES are affected.
+
+* Need to check totals and counts using several filters;
+* Need to check if creatures are listed in alphabetical order;
+
+and different scenarios:
+
+* Need to works in CreatureHealedPower logs;
+* Need to works in CreatureLostPower logs;
 * Need to works in PlayerLostPowerByUnknown;
 * Need to works in PlayerLostPowerByCreature;
 
-![Screenshot (42)](https://user-images.githubusercontent.com/56951490/237007400-60a3745e-9b99-4ba4-adfa-9a466d580ade.png)
+![Screenshot (44)](https://user-images.githubusercontent.com/56951490/237010056-bca1a57e-f89a-4d28-9ec2-aef4637ea3a7.png)
 
 
