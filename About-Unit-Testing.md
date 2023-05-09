@@ -77,14 +77,17 @@ and different scenarios:
 
 ## SpotlightViewTest (Extra)
 
-> The objective of these test cases is create fake files that simulate different scenarios of the same kind of log and validate if the system knows to manager this variations when LOOT items happen.
+> The objective of these test cases is create fake files that simulate different scenarios of the same kind of log and validate if the system knows to manager this variations when CREATURES selected by SPOTLIGHT are affected.
 
-* Need to check totals and counts using several filters;
+* Need to show only creatures match with wildcard informed;
 * Need to check if items are listed in alphabetical order;
-* Need to check if items are listed using plural names;
-* Need to check if items are add 1 when not informed;
-* Need to check if items are ignored when informed NOTHING;
+* Need to check totals for each creature listed;
 
-and different scenarios:
+reading different scenarios:
 
-* Need to works in PlayerLootedByCreature logs;
+* Need to works in CreatureHealedPower logs;
+* Need to works in CreatureLostPower logs;
+* Need to works in PlayerLostPowerByCreature logs;
+
+![Screenshot (46)](https://user-images.githubusercontent.com/56951490/237024301-688b8467-1236-4a6a-84bc-ce85512322e9.png)
+
